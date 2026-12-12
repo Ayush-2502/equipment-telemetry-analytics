@@ -1,0 +1,4 @@
+machine_type,quality_tier,observations,fleet_share_pct,failures,failure_rate_pct,avg_torque_nm,avg_rpm,avg_power_watts,avg_tool_wear_min
+L,Low (60% of fleet),6000,60.0,235,3.92,40.0,1539.5,6282.8,108.4
+M,Medium (30% of fleet),2997,29.97,83,2.77,40.02,1537.6,6279.1,107.3
+H,High (10% of fleet),1003,10.03,21,2.09,39.84,1538.1,6263.6,107.4

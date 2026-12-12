@@ -1,0 +1,5 @@
+operating_zone,observations,failures,failure_rate_pct
+Thermal Dissipation Zone (dT<8.6K & RPM<1380),103,103,100.0
+Power Out-of-Band (<3.5kW or >9.0kW),92,92,100.0
+"High Wear-Torque Zone (>=11,000 min*Nm)",104,81,77.88
+Normal Operating Envelope,9701,63,0.65

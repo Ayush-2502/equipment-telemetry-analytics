@@ -1,0 +1,11 @@
+deterministic_combo,deterministic_modes,cases
+HDF ,1,106
+PWF ,1,80
+OSF ,1,78
+TWF ,1,43
+PWF OSF ,2,11
+,0,9
+HDF OSF ,2,6
+HDF PWF ,2,3
+TWF OSF ,2,2
+TWF PWF OSF ,3,1

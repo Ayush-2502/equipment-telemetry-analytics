@@ -1,0 +1,9 @@
+feature,label,healthy_median,failed_median,median_diff,mann_whitney_u,mann_whitney_p,significant_alpha_0_01,rank_biserial_effect,spearman_rho_failure
+air_temp_k,Air Temperature [K],300.0,301.6,1.6,2072260.0,8.656108133039112e-17,True,0.2655,0.0832
+process_temp_k,Process Temperature [K],310.0,310.4,0.4,1846182.5,6.486083127989518e-05,True,0.1274,0.0399
+delta_temp_k,Temp Differential dT [K],9.8,9.3,-0.5,1107219.0,3.0871955876722472e-24,True,-0.3239,-0.1016
+rotational_speed,Rotational Speed [rpm],1507.0,1365.0,-142.0,764120.0,9.706907631568239e-63,True,-0.5334,-0.1672
+torque_nm,Torque [Nm],39.9,53.7,13.8,2522586.0,2.262232331232534e-64,True,0.5405,0.1694
+power_watts,Mechanical Power [W],6243.05,7611.43,1368.38,2442070.0,1.6551561884455456e-53,True,0.4913,0.154
+tool_wear_min,Tool Wear [min],107.0,165.0,58.0,2168468.0,2.9164608736257626e-24,True,0.3242,0.1016
+wear_torque_index,Wear x Torque Index,3952.8,7681.8,3729.0,2307100.5,1.3362449886458294e-37,True,0.4089,0.1282

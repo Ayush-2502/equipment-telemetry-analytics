@@ -1,0 +1,9 @@
+feature,label,null_count,min,median,mean,max,iqr_low_bound,iqr_high_bound,iqr_outliers,zscore_outliers_gt3,iqr_outlier_failure_rate_pct
+air_temp_k,Air Temperature [K],0,295.3,300.1,300.0,304.5,293.5,306.3,0,0,0.0
+process_temp_k,Process Temperature [K],0,305.7,310.1,310.01,313.8,305.35,314.55,0,0,0.0
+delta_temp_k,Temp Differential dT [K],0,7.6,9.8,10.0,12.1,6.75,13.55,0,0,0.0
+rotational_speed,Rotational Speed [rpm],0,1168.0,1503.0,1538.78,2886.0,1139.5,1895.5,418,164,8.37
+torque_nm,Torque [Nm],0,3.8,40.1,39.99,76.6,12.8,67.2,69,25,89.86
+power_watts,Mechanical Power [W],0,1148.44,6271.03,6279.74,10469.92,3398.44,9165.74,60,30,100.0
+tool_wear_min,Tool Wear [min],0,0.0,108.0,107.95,253.0,-110.5,325.5,0,0,0.0
+wear_torque_index,Wear x Torque Index [min*Nm],0,0.0,4012.95,4314.66,16497.0,-4509.38,12752.03,20,19,100.0

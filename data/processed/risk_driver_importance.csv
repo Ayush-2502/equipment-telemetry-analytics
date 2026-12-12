@@ -1,0 +1,12 @@
+feature,importance_pct
+rotational_speed,20.76
+torque_nm,19.58
+power_watts,16.92
+tool_wear_min,13.74
+wear_torque_index,11.54
+delta_temp_k,9.04
+air_temp_k,4.69
+process_temp_k,2.89
+machine_type_M,0.33
+machine_type_L,0.32
+machine_type_H,0.2

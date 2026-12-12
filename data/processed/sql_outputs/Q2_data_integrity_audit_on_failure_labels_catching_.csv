@@ -1,0 +1,6 @@
+flag_audit_status,record_count,share_pct,flagged_failures,random_failure_flags
+Valid Healthy,9643,96.43,0,0
+Valid Single-Mode Failure,307,3.07,307,1
+Valid Multi-Mode Failure,23,0.23,23,0
+Flag Anomaly: RNF=1 with Failure=0,18,0.18,0,18
+Flag Anomaly: Failure=1 with All Mode Flags=0,9,0.09,9,0

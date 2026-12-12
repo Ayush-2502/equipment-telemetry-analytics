@@ -1,0 +1,2 @@
+total_observations,unique_machines,total_failures,failure_rate_pct,iqr_outlier_observations,avg_delta_temp_k,avg_power_watts,avg_tool_wear_min
+10000,10000,339,3.39,459,10.0,6279.7,108.0

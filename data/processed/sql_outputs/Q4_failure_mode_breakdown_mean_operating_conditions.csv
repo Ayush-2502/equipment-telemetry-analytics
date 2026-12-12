@@ -1,0 +1,6 @@
+failure_mode,occurrences,avg_delta_temp_k,avg_rpm,avg_torque_nm,avg_power_watts,avg_tool_wear_min
+HDF (Heat Dissipation),115,8.23,1337.3,53.17,7433.2,107.2
+OSF (Overstrain),98,10.03,1350.3,58.37,8230.2,207.7
+PWF (Power Failure),95,9.88,1764.0,48.51,7251.8,101.9
+TWF (Tool Wear),46,9.87,1566.2,37.84,6019.3,216.4
+RNF (Random Flag),19,9.95,1485.0,43.67,6685.7,124.5
